@@ -8,7 +8,7 @@ RUN npm install
 COPY . .
 RUN npm run build
 
-FROM nginx:1.29-alpine-slim
+FROM nginx:1.30-alpine-slim
 
 LABEL org.opencontainers.image.source=https://github.com/augustinpasq/augustinpasquier.fr
 
