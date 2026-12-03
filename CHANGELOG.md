@@ -1,3 +1,10 @@
+## [3.5.1](https://github.com/augustinpasq/augustinpasquier.fr/compare/v3.5.0...v3.5.1) (2026-12-03)
+
+
+### Bug Fixes
+
+* **deps:** update nginx base image ([05fdd0a](https://github.com/augustinpasq/augustinpasquier.fr/commit/05fdd0a658db10a0d01363c889c1f30de954c830))
+
 # [3.5.0](https://github.com/augustinpasq/augustinpasquier.fr/compare/v3.4.0...v3.5.0) (2026-11-21)
 
 
